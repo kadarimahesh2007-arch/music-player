@@ -1,5 +1,11 @@
 [
   {
+    "id":3,
+    "title":"New update",
+    "text":"Enjoy the new update with version v1.2 with offline game and also more user experience",
+    "date":"2026-12-27" 
+  },
+  {
     "id": 2,
     "title": "Happy Sunday 🎵",
     "text": "Hello everyone!\nEnjoy your music today.",
